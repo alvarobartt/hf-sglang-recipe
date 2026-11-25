@@ -1,0 +1,71 @@
+from hf_sglang_recipe.reference import ReleaseReference
+
+
+def example_reference() -> ReleaseReference:
+    native = (
+        "Qwen3ForCausalLM",
+        "Qwen3_5ForConditionalGeneration",
+        "Gemma4ForConditionalGeneration",
+        "MistralForCausalLM",
+        "PixtralForConditionalGeneration",
+        "DeepseekV32ForCausalLM",
+        "DeepseekV4ForCausalLM",
+    )
+    return {
+        "version": "0.5.23",
+        "transformers_version": "5.16.1",
+        "architectures": {**dict.fromkeys(native, "sglang"), "GemmaForCausalLM": "transformers"},
+        "server_flags": [
+            "--model-path",
+            "--context-length",
+            "--revision",
+            "--model-impl",
+            "--model-config-parser",
+            "--load-format",
+            "--trust-remote-code",
+            "--chat-template",
+            "--tool-call-parser",
+            "--reasoning-parser",
+            "--kv-cache-dtype",
+            "--mem-fraction-static",
+            "--tp-size",
+        ],
+        "tool_parsers": [
+            "hermes",
+            "response_template",
+            "mistral",
+            "gemma4",
+            "qwen25",
+            "qwen3_coder",
+            "deepseekv32",
+            "deepseekv4",
+        ],
+        "reasoning_parsers": [
+            "qwen3",
+            "deepseek-r1",
+            "response_template",
+            "mistral",
+            "gemma4",
+            "deepseek-v3",
+            "deepseek-v4",
+        ],
+        "config_types": [
+            "qwen3",
+            "qwen3_5",
+            "gemma4",
+            "gemma",
+            "mistral",
+            "pixtral",
+            "deepseek_v32",
+            "deepseek_v4",
+        ],
+        "tokenizer_classes": [
+            "Qwen2TokenizerFast",
+            "Qwen2Tokenizer",
+            "GemmaTokenizer",
+            "LlamaTokenizerFast",
+            "PreTrainedTokenizerFast",
+        ],
+        "processor_classes": [],
+        "sources": {},
+    }

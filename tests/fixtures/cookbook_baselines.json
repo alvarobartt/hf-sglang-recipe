@@ -1,0 +1,661 @@
+{
+  "reference": "SGLang v0.5.23 cookbook; only generated baseline fields are compared. Model files contain pinned metadata and template excerpts.",
+  "models": [
+    {
+      "model": "google/gemma-4-E2B-it",
+      "hub_revision": "4adf15748de9e1a0097b6274cee9c15836c41c37",
+      "arguments": [],
+      "expected": {
+        "model-path": "google/gemma-4-E2B-it",
+        "context-length": "131072",
+        "tool-call-parser": "gemma4",
+        "reasoning-parser": "gemma4"
+      },
+      "files": {
+        "config.json": {
+          "architectures": [
+            "Gemma4ForConditionalGeneration"
+          ],
+          "audio_config": {
+            "_name_or_path": "",
+            "architectures": null,
+            "attention_chunk_size": 12,
+            "attention_context_left": 13,
+            "attention_context_right": 0,
+            "attention_invalid_logits_value": -1000000000.0,
+            "attention_logit_cap": 50.0,
+            "chunk_size_feed_forward": 0,
+            "conv_kernel_size": 5,
+            "dtype": "bfloat16",
+            "gradient_clipping": 10000000000.0,
+            "hidden_act": "silu",
+            "hidden_size": 1024,
+            "id2label": {
+              "0": "LABEL_0",
+              "1": "LABEL_1"
+            },
+            "initializer_range": 0.02,
+            "is_encoder_decoder": false,
+            "label2id": {
+              "LABEL_0": 0,
+              "LABEL_1": 1
+            },
+            "model_type": "gemma4_audio",
+            "num_attention_heads": 8,
+            "num_hidden_layers": 12,
+            "output_attentions": false,
+            "output_hidden_states": false,
+            "output_proj_dims": 1536,
+            "problem_type": null,
+            "residual_weight": 0.5,
+            "return_dict": true,
+            "rms_norm_eps": 1e-06,
+            "subsampling_conv_channels": [
+              128,
+              32
+            ],
+            "use_clipped_linears": true
+          },
+          "audio_token_id": 258881,
+          "boa_token_id": 256000,
+          "boi_token_id": 255999,
+          "dtype": "bfloat16",
+          "eoa_token_id": 258883,
+          "eoa_token_index": 258883,
+          "eoi_token_id": 258882,
+          "eos_token_id": [
+            1,
+            106
+          ],
+          "image_token_id": 258880,
+          "initializer_range": 0.02,
+          "model_type": "gemma4",
+          "text_config": {
+            "attention_bias": false,
+            "attention_dropout": 0.0,
+            "attention_k_eq_v": false,
+            "bos_token_id": 2,
+            "dtype": "bfloat16",
+            "enable_moe_block": false,
+            "eos_token_id": 1,
+            "expert_intermediate_size": null,
+            "final_logit_softcapping": 30.0,
+            "global_head_dim": 512,
+            "head_dim": 256,
+            "hidden_activation": "gelu_pytorch_tanh",
+            "hidden_size": 1536,
+            "hidden_size_per_layer_input": 256,
+            "initializer_range": 0.02,
+            "intermediate_size": 6144,
+            "layer_types": [
+              "sliding_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "full_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "full_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "full_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "full_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "full_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "full_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "sliding_attention",
+              "full_attention"
+            ],
+            "max_position_embeddings": 131072,
+            "model_type": "gemma4_text",
+            "num_attention_heads": 8,
+            "num_experts": null,
+            "num_global_key_value_heads": null,
+            "num_hidden_layers": 35,
+            "num_key_value_heads": 1,
+            "num_kv_shared_layers": 20,
+            "pad_token_id": 0,
+            "rms_norm_eps": 1e-06,
+            "rope_parameters": {
+              "full_attention": {
+                "partial_rotary_factor": 0.25,
+                "rope_theta": 1000000.0,
+                "rope_type": "proportional"
+              },
+              "sliding_attention": {
+                "rope_theta": 10000.0,
+                "rope_type": "default"
+              }
+            },
+            "sliding_window": 512,
+            "tie_word_embeddings": true,
+            "top_k_experts": null,
+            "use_bidirectional_attention": null,
+            "use_cache": true,
+            "use_double_wide_mlp": true,
+            "vocab_size": 262144,
+            "vocab_size_per_layer_input": 262144
+          },
+          "tie_word_embeddings": true,
+          "transformers_version": "5.5.0.dev0",
+          "video_token_id": 258884,
+          "vision_config": {
+            "_name_or_path": "",
+            "architectures": null,
+            "attention_bias": false,
+            "attention_dropout": 0.0,
+            "chunk_size_feed_forward": 0,
+            "default_output_length": 280,
+            "dtype": "bfloat16",
+            "global_head_dim": 64,
+            "head_dim": 64,
+            "hidden_activation": "gelu_pytorch_tanh",
+            "hidden_size": 768,
+            "id2label": {
+              "0": "LABEL_0",
+              "1": "LABEL_1"
+            },
+            "initializer_range": 0.02,
+            "intermediate_size": 3072,
+            "is_encoder_decoder": false,
+            "label2id": {
+              "LABEL_0": 0,
+              "LABEL_1": 1
+            },
+            "max_position_embeddings": 131072,
+            "model_type": "gemma4_vision",
+            "num_attention_heads": 12,
+            "num_hidden_layers": 16,
+            "num_key_value_heads": 12,
+            "output_attentions": false,
+            "output_hidden_states": false,
+            "patch_size": 16,
+            "pooling_kernel_size": 3,
+            "position_embedding_size": 10240,
+            "problem_type": null,
+            "return_dict": true,
+            "rms_norm_eps": 1e-06,
+            "rope_parameters": {
+              "rope_theta": 100.0,
+              "rope_type": "default"
+            },
+            "standardize": false,
+            "use_clipped_linears": true
+          },
+          "vision_soft_tokens_per_image": 280
+        },
+        "tokenizer_config.json": {
+          "tokenizer_class": "GemmaTokenizer",
+          "response_template": {
+            "defaults": {
+              "role": "assistant"
+            },
+            "fields": {
+              "content": {
+                "close": [
+                  "<turn|>",
+                  "<|tool_response>",
+                  "<eos>"
+                ],
+                "content": "text"
+              },
+              "thinking": {
+                "close": "<channel|>",
+                "content": "text",
+                "open": "<|channel>thought\n"
+              },
+              "tool_calls": {
+                "close": "<tool_call|>",
+                "content": "json",
+                "content_args": {
+                  "string_delims": [
+                    [
+                      "<|\"|>",
+                      "<|\"|>"
+                    ]
+                  ],
+                  "unquoted_keys": true
+                },
+                "open_pattern": "<\\|tool_call>call:(?P<name>\\w+)",
+                "repeats": true,
+                "transform": {
+                  "function": {
+                    "arguments": "{content}",
+                    "name": "{name}"
+                  },
+                  "type": "function"
+                }
+              }
+            },
+            "start_anchor": [
+              "<|turn>model\n",
+              "<tool_response|>"
+            ]
+          },
+          "chat_template": {
+            "tool_use": "                    {{- '<|tool_call>call:' + function['name'] + '{' -}}\n        {%- if '<|channel>' in part -%}\n        {{- '<|channel>thought\\n' + thinking_text + '\\n<channel|>' -}}\n%- set thinking_gate = (loop.index0 > ns_turn.last_user_idx) or (preserve_thinking and message.get('tool_calls')) -%}\n  Context: Fixed tool-calling loops, turn closures, and thinking content-ordering.",
+            "default": "                    {{- '<|tool_call>call:' + function['name'] + '{' -}}\n        {%- if '<|channel>' in part -%}\n        {{- '<|channel>thought\\n' + thinking_text + '\\n<channel|>' -}}\n%- set thinking_gate = (loop.index0 > ns_turn.last_user_idx) or (preserve_thinking and message.get('tool_calls')) -%}\n  Context: Fixed tool-calling loops, turn closures, and thinking content-ordering."
+          }
+        }
+      },
+      "source": {
+        "url": "https://github.com/sgl-project/sglang/blob/v0.5.23/docs/src/snippets/autoregressive/gemma4-deployment.jsx",
+        "sha256": "4053beddbc93ed9120ff4e8970a0a77996f55503cc8613327e426c9965806df8",
+        "excerpt": "      commandRule: (value) => value === 'enabled' ? '--tool-call-parser gemma4' : null\n      commandRule: (value) => value === 'enabled' ? '--reasoning-parser gemma4' : null"
+      }
+    },
+    {
+      "model": "Qwen/Qwen3-1.7B",
+      "hub_revision": "70d244cc86ccca08cf5af4e1e306ecf908b1ad5e",
+      "arguments": [],
+      "expected": {
+        "model-path": "Qwen/Qwen3-1.7B",
+        "context-length": "40960",
+        "tool-call-parser": "qwen25",
+        "reasoning-parser": "qwen3"
+      },
+      "files": {
+        "config.json": {
+          "architectures": [
+            "Qwen3ForCausalLM"
+          ],
+          "attention_bias": false,
+          "attention_dropout": 0.0,
+          "bos_token_id": 151643,
+          "eos_token_id": 151645,
+          "head_dim": 128,
+          "hidden_act": "silu",
+          "hidden_size": 2048,
+          "initializer_range": 0.02,
+          "intermediate_size": 6144,
+          "max_position_embeddings": 40960,
+          "max_window_layers": 28,
+          "model_type": "qwen3",
+          "num_attention_heads": 16,
+          "num_hidden_layers": 28,
+          "num_key_value_heads": 8,
+          "rms_norm_eps": 1e-06,
+          "rope_scaling": null,
+          "rope_theta": 1000000,
+          "sliding_window": null,
+          "tie_word_embeddings": true,
+          "torch_dtype": "bfloat16",
+          "transformers_version": "4.51.0",
+          "use_cache": true,
+          "use_sliding_window": false,
+          "vocab_size": 151936
+        },
+        "tokenizer_config.json": {
+          "tokenizer_class": "Qwen2Tokenizer",
+          "chat_template": {
+            "tool_use": "\"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n                {%- set reasoning_content = content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n            {%- if '</think>' in content %}\n        {%- if message.tool_calls %}\n    {%- if enable_thinking is defined and enable_thinking is false %}",
+            "default": "\"\\n</tools>\\n\\nFor each function call, return a json object with function name and arguments within <tool_call></tool_call> XML tags:\\n<tool_call>\\n{\\\"name\\\": <function-name>, \\\"arguments\\\": <args-json-object>}\\n</tool_call><|im_end|>\\n\" }}\n                {%- set reasoning_content = content.split('</think>')[0].rstrip('\\n').split('<think>')[-1].lstrip('\\n') %}\n            {%- if '</think>' in content %}\n        {%- if message.tool_calls %}\n    {%- if enable_thinking is defined and enable_thinking is false %}"
+          }
+        }
+      },
+      "source": {
+        "url": "https://github.com/sgl-project/sglang/blob/v0.5.23/docs/src/snippets/autoregressive/qwen3-deployment.jsx",
+        "sha256": "59437d5da4164f6d1f6ddfd0683892db779332bb2d09fcc6de7c56491e3ceaf9",
+        "excerpt": "      cmd += ' \\\\\\n  --tool-call-parser qwen25';\n      cmd += ' \\\\\\n  --reasoning-parser qwen3';"
+      }
+    },
+    {
+      "model": "Qwen/Qwen3.8-27B",
+      "hub_revision": "37561816e66b5b9153b1b64c10968c18c1e6f4a0",
+      "arguments": [],
+      "expected": {
+        "model-path": "Qwen/Qwen3.8-27B",
+        "context-length": "262144",
+        "tool-call-parser": "qwen3_coder",
+        "reasoning-parser": "qwen3"
+      },
+      "files": {
+        "config.json": {
+          "architectures": [
+            "Qwen3_5ForConditionalGeneration"
+          ],
+          "image_token_id": 248056,
+          "language_model_only": false,
+          "model_type": "qwen3_5",
+          "text_config": {
+            "attention_bias": false,
+            "attention_dropout": 0.0,
+            "attn_output_gate": true,
+            "bos_token_id": 248044,
+            "dtype": "bfloat16",
+            "eos_token_id": 248044,
+            "full_attention_interval": 4,
+            "head_dim": 256,
+            "hidden_act": "silu",
+            "hidden_size": 5120,
+            "initializer_range": 0.02,
+            "intermediate_size": 17408,
+            "layer_types": [
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention",
+              "linear_attention",
+              "linear_attention",
+              "linear_attention",
+              "full_attention"
+            ],
+            "linear_conv_kernel_dim": 4,
+            "linear_key_head_dim": 128,
+            "linear_num_key_heads": 16,
+            "linear_num_value_heads": 48,
+            "linear_value_head_dim": 128,
+            "mamba_ssm_dtype": "float32",
+            "max_position_embeddings": 262144,
+            "model_type": "qwen3_5_text",
+            "mtp_num_hidden_layers": 1,
+            "mtp_use_dedicated_embeddings": false,
+            "num_attention_heads": 24,
+            "num_hidden_layers": 64,
+            "num_key_value_heads": 4,
+            "output_gate_type": "swish",
+            "pad_token_id": null,
+            "partial_rotary_factor": 0.25,
+            "rms_norm_eps": 1e-06,
+            "rope_parameters": {
+              "mrope_interleaved": true,
+              "mrope_section": [
+                11,
+                11,
+                10
+              ],
+              "partial_rotary_factor": 0.25,
+              "rope_theta": 10000000,
+              "rope_type": "default"
+            },
+            "tie_word_embeddings": false,
+            "use_cache": true,
+            "vocab_size": 248320
+          },
+          "tie_word_embeddings": false,
+          "transformers_version": "5.8.0.dev0",
+          "video_token_id": 248057,
+          "vision_config": {
+            "deepstack_visual_indexes": [],
+            "depth": 27,
+            "hidden_act": "gelu_pytorch_tanh",
+            "hidden_size": 1152,
+            "in_channels": 3,
+            "initializer_range": 0.02,
+            "intermediate_size": 4304,
+            "model_type": "qwen3_5",
+            "num_heads": 16,
+            "num_position_embeddings": 2304,
+            "out_hidden_size": 5120,
+            "patch_size": 16,
+            "spatial_merge_size": 2,
+            "temporal_patch_size": 2
+          },
+          "vision_end_token_id": 248054,
+          "vision_start_token_id": 248053
+        },
+        "tokenizer_config.json": {
+          "tokenizer_class": "Qwen2Tokenizer",
+          "response_template": {
+            "defaults": {
+              "role": "assistant"
+            },
+            "start_anchor": "<|im_start|>assistant\n",
+            "fields": {
+              "reasoning_content": {
+                "open": "<think>",
+                "close_pattern": "</think>|(?=<tool_call>)",
+                "content": "text"
+              },
+              "tool_calls": {
+                "open_pattern": "<tool_call>\\s*<function=(?P<name>[^>\\n]+)>",
+                "close_pattern": "</tool_call>|(?=<tool_call>)",
+                "repeats": true,
+                "content": "xml-inline",
+                "content_args": {
+                  "tag_pattern": "<parameter=(?P<key>[^>\\n]+)>\\n?(?P<value>.*?)\\n?(?:</parameter>|(?=<parameter=)|(?=</function>))"
+                },
+                "transform": {
+                  "type": "function",
+                  "function": {
+                    "name": "{name}",
+                    "arguments": "{content}"
+                  }
+                }
+              },
+              "content": {
+                "close": [
+                  "<|im_end|>",
+                  "<|endoftext|>"
+                ],
+                "content": "text",
+                "repeats": true,
+                "join": ""
+              }
+            }
+          },
+          "chat_template": {
+            "tool_use": "    {{- '\\n\\nIf you choose to call a function ONLY reply in the following format with NO suffix:\\n\\n<tool_call>\\n<function=example_function_name>\\n<parameter=example_parameter_1>\\nvalue_1\\n</parameter>\\n<parameter=example_parameter_2>\\nThis is the value for the second parameter\\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\\n\\n<tool_call>\\n<function=example_function_name>\\n<parameter=example_parameter_1>\\nvalue_1\\n</parameter>\\n<parameter=example_parameter_2>\\nThis is the value for the second parameter\\nthat can span\n            {{- '<think>\\n' + reasoning_content + '\\n</think>\\n\\n' + content }}\n        {%- if message.tool_calls and message.tool_calls is iterable and message.tool_calls is not mapping %}\n{%- if enable_thinking is undefined or enable_thinking is true %}",
+            "default": "    {{- '\\n\\nIf you choose to call a function ONLY reply in the following format with NO suffix:\\n\\n<tool_call>\\n<function=example_function_name>\\n<parameter=example_parameter_1>\\nvalue_1\\n</parameter>\\n<parameter=example_parameter_2>\\nThis is the value for the second parameter\\n\nIf you choose to call a function ONLY reply in the following format with NO suffix:\\n\\n<tool_call>\\n<function=example_function_name>\\n<parameter=example_parameter_1>\\nvalue_1\\n</parameter>\\n<parameter=example_parameter_2>\\nThis is the value for the second parameter\\nthat can span\n            {{- '<think>\\n' + reasoning_content + '\\n</think>\\n\\n' + content }}\n        {%- if message.tool_calls and message.tool_calls is iterable and message.tool_calls is not mapping %}\n{%- if enable_thinking is undefined or enable_thinking is true %}"
+          }
+        }
+      },
+      "source": {
+        "url": "https://github.com/sgl-project/sglang/blob/v0.5.23/docs/src/snippets/configs/Qwen/qwen3.8-27b.jsx",
+        "sha256": "cb0e767717a4aa09e9de8ded9efef3d9c74e6b57a4c629ac0c5f0e551b095201",
+        "excerpt": "        { id: \"toolCall\",  label: \"Tool Call Parser\", flag: \"--tool-call-parser qwen3_coder\" },\n        { id: \"reasoning\", label: \"Reasoning Parser\", flag: \"--reasoning-parser qwen3\" },"
+      }
+    },
+    {
+      "model": "deepseek-ai/DeepSeek-V4-Flash",
+      "hub_revision": "60d8d70770c6776ff598c94bb586a859a38244f1",
+      "arguments": [],
+      "expected": {
+        "model-path": "deepseek-ai/DeepSeek-V4-Flash",
+        "context-length": "1048576",
+        "tool-call-parser": "deepseekv4",
+        "reasoning-parser": "deepseek-v4"
+      },
+      "files": {
+        "config.json": {
+          "architectures": [
+            "DeepseekV4ForCausalLM"
+          ],
+          "attention_bias": false,
+          "attention_dropout": 0.0,
+          "bos_token_id": 0,
+          "eos_token_id": 1,
+          "expert_dtype": "fp4",
+          "hc_eps": 1e-06,
+          "hc_mult": 4,
+          "hc_sinkhorn_iters": 20,
+          "head_dim": 512,
+          "hidden_act": "silu",
+          "hidden_size": 4096,
+          "index_head_dim": 128,
+          "index_n_heads": 64,
+          "index_topk": 512,
+          "initializer_range": 0.02,
+          "max_position_embeddings": 1048576,
+          "model_type": "deepseek_v4",
+          "moe_intermediate_size": 2048,
+          "n_routed_experts": 256,
+          "n_shared_experts": 1,
+          "norm_topk_prob": true,
+          "num_attention_heads": 64,
+          "num_experts_per_tok": 6,
+          "num_hidden_layers": 43,
+          "num_hash_layers": 3,
+          "num_key_value_heads": 1,
+          "num_nextn_predict_layers": 1,
+          "o_groups": 8,
+          "o_lora_rank": 1024,
+          "q_lora_rank": 1024,
+          "qk_rope_head_dim": 64,
+          "quantization_config": {
+            "activation_scheme": "dynamic",
+            "fmt": "e4m3",
+            "quant_method": "fp8",
+            "scale_fmt": "ue8m0",
+            "weight_block_size": [
+              128,
+              128
+            ]
+          },
+          "rms_norm_eps": 1e-06,
+          "rope_scaling": {
+            "beta_fast": 32,
+            "beta_slow": 1,
+            "factor": 16,
+            "original_max_position_embeddings": 65536,
+            "type": "yarn"
+          },
+          "rope_theta": 10000,
+          "routed_scaling_factor": 1.5,
+          "scoring_func": "sqrtsoftplus",
+          "sliding_window": 128,
+          "swiglu_limit": 10.0,
+          "tie_word_embeddings": false,
+          "topk_method": "noaux_tc",
+          "torch_dtype": "bfloat16",
+          "transformers_version": "4.57.1",
+          "use_cache": true,
+          "vocab_size": 129280,
+          "compress_rope_theta": 160000,
+          "compress_ratios": [
+            0,
+            0,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            128,
+            4,
+            0
+          ]
+        },
+        "tokenizer_config.json": {
+          "tokenizer_class": "PreTrainedTokenizerFast",
+          "chat_template": {
+            "tool_use": "thinking_start_token: str = \"<think>\"\nthinking_end_token: str = \"</think>\"\ndsml_token: str = \"\uff5cDSML\uff5c\"\nassistant_msg_template: str = \"{reasoning}{content}{tool_calls}\" + eos_token\nwith tool calling, thinking mode, and quick instruction task support.",
+            "default": "thinking_start_token: str = \"<think>\"\nthinking_end_token: str = \"</think>\"\ndsml_token: str = \"\uff5cDSML\uff5c\"\nassistant_msg_template: str = \"{reasoning}{content}{tool_calls}\" + eos_token\nwith tool calling, thinking mode, and quick instruction task support."
+          }
+        }
+      },
+      "source": {
+        "url": "https://github.com/sgl-project/sglang/blob/v0.5.23/docs/src/snippets/configs/deepseek-ai/deepseek-v4.jsx",
+        "sha256": "23636432472ede47b5d07e780cda20986585cf5ddb2dd4c336828b5426e55f7d",
+        "excerpt": "        { id: \"toolCall\",  label: \"Tool Call Parser\", flag: \"--tool-call-parser deepseekv4\" },\n        { id: \"reasoning\", label: \"Reasoning Parser\", flag: \"--reasoning-parser deepseek-v4\" },"
+      }
+    }
+  ]
+}
